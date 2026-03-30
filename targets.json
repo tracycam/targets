@@ -4048,5 +4048,46 @@
                 "prior_target_name": "DIY_2400_RX_ESP8285_SX1280"
             }
         }
+    },
+    "rate": {
+        "name": "RATE",
+        "rx_2400": {
+            "nano": {
+                "product_name": "RATE 2.4GHz RX 100mW",
+                "lua_name": "RATE 2G4RX 100mW",
+                "layout_file": "Generic 2400 PA.json",
+                "overlay": {
+                    "radio_dcdc": true
+                },
+                "upload_methods": ["uart", "wifi", "betaflight"],
+                "min_version": "3.0.0",
+                "platform": "esp8285",
+                "firmware": "Unified_ESP8285_2400_RX",
+                "prior_target_name": "RATE_2G4RX_100"
+            },
+            "nanopro": {
+                "product_name": "RATE 2.4GHz RX PRO 100mW",
+                "lua_name": "RATE 2G4RX 100mW PRO",
+                "layout_file": "Generic 2400 PA.json",
+                "overlay": {
+                    "radio_dcdc": false
+                },
+                "upload_methods": ["uart", "wifi", "betaflight"],
+                "min_version": "3.0.0",
+                "platform": "esp8285",
+                "firmware": "Unified_ESP8285_2400_RX",
+                "prior_target_name": "RATE_2G4RX_100"
+            },
+            "ep": {
+                "product_name": "RATE EP1/2 2.4GHz RX",
+                "lua_name": "RATE EP 2400",
+                "layout_file": "Generic 2400.json",
+                "upload_methods": ["uart", "wifi", "betaflight"],
+                "min_version": "3.0.0",
+                "platform": "esp8285",
+                "firmware": "Unified_ESP8285_2400_RX",
+                "prior_target_name": "RATE_EP_2400_RX"
+            }
+        }
     }
 }
